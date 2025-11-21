@@ -1,0 +1,4 @@
+crewai[google-genai]
+streamlit
+python-dotenv
+PyPDF2
